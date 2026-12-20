@@ -1,5 +1,6 @@
 # Tower of Slop
 ## This reimplementation (and most of the README) was made entirely by Claude Opus 5.5 Be warned!
+## The original game exe is available for free from [the askiisoft website](https://askiisoft.com/games/tower-of-heaven/), right at the very bottom!
 
 A C++/SDL3 reimplementation of the Game Maker 7 runner for Askiisoft's *Tower of Heaven*
 (2009), aiming to play the same as the original frame for frame.
